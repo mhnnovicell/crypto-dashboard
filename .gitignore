@@ -1,23 +1,21 @@
-# gitignore template for Drupal 8 projects
-#
-# earlier versions of Drupal are tracked in `community/PHP/`
-#
-# follows official upstream conventions:
-# https://www.drupal.org/docs/develop/using-composer
+# Dependencies
+node_modules/
 
-# Ignore configuration files that may contain sensitive information
-/web/sites/*/*settings*.php
-/web/sites/*/*services*.yml
+# Build output
+.vinxi/
+.output/
+dist/
 
-# Ignore paths that may contain user-generated content
-/web/sites/*/files
-/web/sites/*/public
-/web/sites/*/private
-/web/sites/*/files-public
-/web/sites/*/files-private
+# Environment
+.env
+.env.local
 
-# Ignore paths that may contain temporary files
-/web/sites/*/translations
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
 /web/sites/*/tmp
 /web/sites/*/cache
 
